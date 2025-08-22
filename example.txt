@@ -1,0 +1,4 @@
+Hello, this is my first file!
+AM excited about this topic. we are looking at file reading and writing in python.
+This is a best practice for appending and reading into a file. using with helps so that u dont use the file.close method.
+This is a best practice for appending and reading into a file. using with helps so that u dont use the file.close method.
